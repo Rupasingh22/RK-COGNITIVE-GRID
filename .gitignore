@@ -38,7 +38,7 @@ docker/volumes/
 *.rdb
 
 # Local uploaded file storage
-storage/
+/backend/storage/
 backend/.cache/
 
 # Logs, temp & generated artifacts
