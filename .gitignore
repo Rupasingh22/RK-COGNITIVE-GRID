@@ -37,9 +37,10 @@ docker/volumes/
 *.aof
 *.rdb
 
-# Local uploaded file storage
+# Local uploaded file storage & runtime model cache
 /backend/storage/
 backend/.cache/
+/storage/
 
 # Logs, temp & generated artifacts
 logs/
@@ -48,7 +49,7 @@ tmp/
 temp/
 cache/
 .cache/
-models/
+/storage/models/
 data/raw/
 data/processed/
 
